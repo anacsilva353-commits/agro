@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroCampo | Gestão Financeira Rural</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🌾</div>
+        <div>
+          <div class="brand-name">AgroCampo</div>
+          <div class="brand-sub">Produção Rural</div>
+        </div>
+      </div>
+
+      <div class="nav-label">Menu principal</div>
+      <nav class="nav">
+        <a href="index.html"><span class="icon">📊</span> Dashboard</a>
+        <a href="estoque.html"><span class="icon">📦</span> Estoque</a>
+        <a href="plantacoes.html"><span class="icon">🌱</span> Plantações</a>
+        <a href="financeiro.html" class="ativo"><span class="icon">💰</span> Financeiro</a>
+        <a href="maquinas.html"><span class="icon">🚜</span> Máquinas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        AgroCampo Produção Rural<br>
+        Safra 2025/2026
+      </div>
+    </aside>
+
+    <!-- ================= CONTEÚDO ================= -->
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h1>Gestão Financeira Rural</h1>
+          <p class="subtitulo">Receitas, despesas e resultado da safra 2025/2026</p>
+        </div>
+        <div class="data">📅 07 de dezembro de 2026</div>
+      </div>
+
+      <!-- Cards de resumo -->
+      <section class="cards-grid">
+        <article class="card card-kpi">
+          <span class="card-icone">📈</span>
+          <span class="card-rotulo">Total Receitas</span>
+          <div class="card-valor">R$ 260.000</div>
+          <p class="card-nota">Vendas de soja, milho e feijão</p>
+        </article>
+
+        <article class="card card-kpi alerta">
+          <span class="card-icone">📉</span>
+          <span class="card-rotulo">Total Despesas</span>
+          <div class="card-valor">R$ 145.000</div>
+          <p class="card-nota">Insumos, serviços e manutenção</p>
+        </article>
+
+        <article class="card card-kpi">
+          <span class="card-icone">💰</span>
+          <span class="card-rotulo">Saldo Líquido</span>
+          <div class="card-valor">R$ 115.000</div>
+          <p class="card-nota">Resultado positivo da safra</p>
+        </article>
+
+        <article class="card card-kpi">
+          <span class="card-icone">🎯</span>
+          <span class="card-rotulo">Margem de Lucro</span>
+          <div class="card-valor">44%</div>
+          <p class="card-nota">Lucratividade sobre a receita</p>
+        </article>
+      </section>
+
+      <!-- Tabela de movimentações -->
+      <section class="painel">
+        <div class="painel-cabecalho">
+          <h2>Movimentações Financeiras</h2>
+          <div class="painel-acoes">
+            <span class="legenda">Lançamentos vinculados às plantações</span>
+            <input class="busca" type="search" data-busca placeholder="Buscar movimentação...">
+          </div>
+        </div>
+
+        <div class="tabela-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Descrição</th>
+                <th>Plantação</th>
+                <th>Tipo</th>
+                <th class="numero">Valor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>06/12/2026</td>
+                <td>Venda de soja — lote 1</td>
+                <td>Talhão Norte</td>
+                <td><span class="badge badge-ok">Receita</span></td>
+                <td class="numero valor-receita">+ R$ 98.000</td>
+              </tr>
+              <tr>
+                <td>05/12/2026</td>
+                <td>Compra de ureia (20 sacos)</td>
+                <td>Talhão Sul</td>
+                <td><span class="badge badge-alerta">Despesa</span></td>
+                <td class="numero valor-despesa">− R$ 6.500</td>
+              </tr>
+              <tr>
+                <td>03/12/2026</td>
+                <td>Venda de milho — safra 2025/2026</td>
+                <td>Talhão Sul</td>
+                <td><span class="badge badge-ok">Receita</span></td>
+                <td class="numero valor-receita">+ R$ 72.000</td>
+              </tr>
+              <tr>
+                <td>01/12/2026</td>
+                <td>Diesel para maquinário agrícola</td>
+                <td>Talhão Norte</td>
+                <td><span class="badge badge-alerta">Despesa</span></td>
+                <td class="numero valor-despesa">− R$ 12.400</td>
+              </tr>
+              <tr>
+                <td>30/11/2026</td>
+                <td>Venda de soja — lote 2</td>
+                <td>Talhão Norte</td>
+                <td><span class="badge badge-ok">Receita</span></td>
+                <td class="numero valor-receita">+ R$ 55.000</td>
+              </tr>
+              <tr>
+                <td>28/11/2026</td>
+                <td>Serviços de pulverização aérea</td>
+                <td>Talhão Leste</td>
+                <td><span class="badge badge-alerta">Despesa</span></td>
+                <td class="numero valor-despesa">− R$ 4.800</td>
+              </tr>
+              <tr>
+                <td>25/11/2026</td>
+                <td>Venda de feijão — safra anterior</td>
+                <td>Talhão Leste</td>
+                <td><span class="badge badge-ok">Receita</span></td>
+                <td class="numero valor-receita">+ R$ 35.000</td>
+              </tr>
+              <tr>
+                <td>20/11/2026</td>
+                <td>Compra de sementes de soja</td>
+                <td>Talhão Norte</td>
+                <td><span class="badge badge-alerta">Despesa</span></td>
+                <td class="numero valor-despesa">− R$ 28.000</td>
+              </tr>
+              <tr>
+                <td>12/11/2026</td>
+                <td>Fertilizante NPK 10-20-20</td>
+                <td>Talhão Sul</td>
+                <td><span class="badge badge-alerta">Despesa</span></td>
+                <td class="numero valor-despesa">− R$ 42.000</td>
+              </tr>
+              <tr>
+                <td>08/11/2026</td>
+                <td>Defensivos agrícolas</td>
+                <td>Talhão Norte</td>
+                <td><span class="badge badge-alerta">Despesa</span></td>
+                <td class="numero valor-despesa">− R$ 18.300</td>
+              </tr>
+              <tr>
+                <td>02/11/2026</td>
+                <td>Manutenção da colheitadeira</td>
+                <td>Talhão Sul</td>
+                <td><span class="badge badge-alerta">Despesa</span></td>
+                <td class="numero valor-despesa">− R$ 33.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="rodape">
+        <span>© 2026 AgroCampo Produção Rural — Protótipo HTML5 + CSS3</span>
+        <span>JavaScript básico • Sistema de Gestão Agrícola</span>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

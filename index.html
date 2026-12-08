@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroCampo | Dashboard de Produtividade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🌾</div>
+        <div>
+          <div class="brand-name">AgroCampo</div>
+          <div class="brand-sub">Produção Rural</div>
+        </div>
+      </div>
+
+      <div class="nav-label">Menu principal</div>
+      <nav class="nav">
+        <a href="index.html" class="ativo"><span class="icon">📊</span> Dashboard</a>
+        <a href="estoque.html"><span class="icon">📦</span> Estoque</a>
+        <a href="plantacoes.html"><span class="icon">🌱</span> Plantações</a>
+        <a href="financeiro.html"><span class="icon">💰</span> Financeiro</a>
+        <a href="maquinas.html"><span class="icon">🚜</span> Máquinas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        AgroCampo Produção Rural<br>
+        Safra 2025/2026
+      </div>
+    </aside>
+
+    <!-- ================= CONTEÚDO ================= -->
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h1>Dashboard de Produtividade</h1>
+          <p class="subtitulo">Visão geral da safra e indicadores da fazenda</p>
+        </div>
+        <div class="data">📅 07 de dezembro de 2026</div>
+      </div>
+
+      <!-- Cards de indicadores -->
+      <section class="cards-grid">
+        <article class="card card-kpi">
+          <span class="card-icone">💸</span>
+          <span class="card-rotulo">Custo da Safra</span>
+          <div class="card-valor">R$ 145.000</div>
+          <p class="card-nota">Acumulado 2025/2026</p>
+        </article>
+
+        <article class="card card-kpi">
+          <span class="card-icone">📈</span>
+          <span class="card-rotulo">Receita Estimada</span>
+          <div class="card-valor">R$ 260.000</div>
+          <p class="card-nota">Projeção de venda da produção</p>
+        </article>
+
+        <article class="card card-kpi">
+          <span class="card-icone">✅</span>
+          <span class="card-rotulo">Lucratividade</span>
+          <div class="card-valor">44%</div>
+          <p class="card-nota">Margem sobre a receita estimada</p>
+        </article>
+
+        <article class="card card-kpi alerta">
+          <span class="card-icone">⚠️</span>
+          <span class="card-rotulo">Alertas</span>
+          <div class="card-valor" id="total-alertas-criticos">2 itens críticos</div>
+          <p class="card-nota">Estoque e manutenção</p>
+        </article>
+      </section>
+
+      <!-- Gráfico + alertas -->
+      <section class="duas-colunas">
+
+        <!-- Gráfico de barras 100% CSS -->
+        <div class="painel">
+          <div class="painel-cabecalho">
+            <h2>Produtividade por Cultura</h2>
+            <span class="legenda">Sacas por hectare (sc/ha)</span>
+          </div>
+
+          <div class="grafico" role="img" aria-label="Gráfico de barras: soja 62, milho 92 e algodão 48 sacas por hectare">
+            <div class="grafico-coluna">
+              <div class="grafico-barra soja" style="height: 62%;">62</div>
+              <div class="grafico-rotulo">Soja</div>
+              <div class="grafico-sub">Talhão Norte</div>
+            </div>
+
+            <div class="grafico-coluna">
+              <div class="grafico-barra milho" style="height: 92%;">92</div>
+              <div class="grafico-rotulo">Milho</div>
+              <div class="grafico-sub">Talhão Sul</div>
+            </div>
+
+            <div class="grafico-coluna">
+              <div class="grafico-barra algodao" style="height: 48%;">48</div>
+              <div class="grafico-rotulo">Algodão</div>
+              <div class="grafico-sub">Talhão Leste</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alertas recentes -->
+        <div class="painel">
+          <div class="painel-cabecalho">
+            <h2>Alertas Recentes</h2>
+          </div>
+
+          <div class="alertas">
+            <div class="alerta-item critico">
+              <span class="alerta-icone">📦</span>
+              <div>
+                <div class="alerta-titulo">Estoque baixo de Ureia</div>
+                <div class="alerta-desc">Restam 8 sacos (mínimo 20). Reposição necessária antes da próxima adubação.</div>
+              </div>
+            </div>
+
+            <div class="alerta-item critico">
+              <span class="alerta-icone">🚜</span>
+              <div>
+                <div class="alerta-titulo">Troca de óleo — Trator John Deere</div>
+                <div class="alerta-desc">Revisão de 500 h vencida há 3 dias. Agendar manutenção preventiva.</div>
+              </div>
+            </div>
+
+            <div class="alerta-item">
+              <span class="alerta-icone">🚚</span>
+              <div>
+                <div class="alerta-titulo">Entrega de defensivos</div>
+                <div class="alerta-desc">Pedido da AgroInsumos previsto para 12/12/2026.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Resumo da safra com barras horizontais -->
+      <section class="painel">
+        <div class="painel-cabecalho">
+          <h2>Visão Geral da Safra</h2>
+          <span class="legenda">Área cultivada e progresso das atividades</span>
+        </div>
+
+        <div class="secao-titulo">🌱 Soja — Talhão Norte (50 ha)</div>
+        <div class="plantacao-progresso-rotulo">
+          <span>Plantio concluído</span><span>100%</span>
+        </div>
+        <div class="barra-progresso"><span style="width: 100%;"></span></div>
+
+        <br>
+
+        <div class="secao-titulo">🌽 Milho — Talhão Sul (35 ha)</div>
+        <div class="plantacao-progresso-rotulo">
+          <span>Adubação em andamento</span><span>65%</span>
+        </div>
+        <div class="barra-progresso"><span style="width: 65%;"></span></div>
+
+        <br>
+
+        <div class="secao-titulo">🫘 Feijão — Talhão Leste (20 ha)</div>
+        <div class="plantacao-progresso-rotulo">
+          <span>Preparo do solo</span><span>40%</span>
+        </div>
+        <div class="barra-progresso"><span style="width: 40%;"></span></div>
+      </section>
+
+      <footer class="rodape">
+        <span>© 2026 AgroCampo Produção Rural — Protótipo HTML5 + CSS3</span>
+        <span>JavaScript básico • Sistema de Gestão Agrícola</span>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

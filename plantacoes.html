@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroCampo | Plantações e Atividades</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🌾</div>
+        <div>
+          <div class="brand-name">AgroCampo</div>
+          <div class="brand-sub">Produção Rural</div>
+        </div>
+      </div>
+
+      <div class="nav-label">Menu principal</div>
+      <nav class="nav">
+        <a href="index.html"><span class="icon">📊</span> Dashboard</a>
+        <a href="estoque.html"><span class="icon">📦</span> Estoque</a>
+        <a href="plantacoes.html" class="ativo"><span class="icon">🌱</span> Plantações</a>
+        <a href="financeiro.html"><span class="icon">💰</span> Financeiro</a>
+        <a href="maquinas.html"><span class="icon">🚜</span> Máquinas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        AgroCampo Produção Rural<br>
+        Safra 2025/2026
+      </div>
+    </aside>
+
+    <!-- ================= CONTEÚDO ================= -->
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h1>Monitoramento de Plantações</h1>
+          <p class="subtitulo">Talhões cultivados, status e histórico de atividades rurais</p>
+        </div>
+        <div class="data">📅 07 de dezembro de 2026</div>
+      </div>
+
+      <!-- Cards dos talhões -->
+      <section class="plantacoes-grid">
+
+        <article class="plantacao-card soja">
+          <div class="plantacao-topo">
+            <div>
+              <h3>Talhão Norte</h3>
+              <p class="plantacao-cultura">Soja • 50 hectares</p>
+            </div>
+            <span class="plantacao-emoji">🌱</span>
+          </div>
+          <span class="badge badge-ok">Em desenvolvimento</span>
+
+          <div class="plantacao-metricas">
+            <div class="metrica">
+              <span class="metrica-valor">62 sc/ha</span>
+              <span class="metrica-rotulo">Produtividade</span>
+            </div>
+            <div class="metrica">
+              <span class="metrica-valor">50 ha</span>
+              <span class="metrica-rotulo">Área</span>
+            </div>
+            <div class="metrica">
+              <span class="metrica-valor">100%</span>
+              <span class="metrica-rotulo">Plantado</span>
+            </div>
+          </div>
+
+          <div class="plantacao-progresso-rotulo">
+            <span>Desenvolvimento da lavoura</span><span>70%</span>
+          </div>
+          <div class="barra-progresso"><span style="width: 70%;"></span></div>
+        </article>
+
+        <article class="plantacao-card milho">
+          <div class="plantacao-topo">
+            <div>
+              <h3>Talhão Sul</h3>
+              <p class="plantacao-cultura">Milho • 35 hectares</p>
+            </div>
+            <span class="plantacao-emoji">🌽</span>
+          </div>
+          <span class="badge badge-atencao">Em floração</span>
+
+          <div class="plantacao-metricas">
+            <div class="metrica">
+              <span class="metrica-valor">92 sc/ha</span>
+              <span class="metrica-rotulo">Produtividade</span>
+            </div>
+            <div class="metrica">
+              <span class="metrica-valor">35 ha</span>
+              <span class="metrica-rotulo">Área</span>
+            </div>
+            <div class="metrica">
+              <span class="metrica-valor">65%</span>
+              <span class="metrica-rotulo">Adubado</span>
+            </div>
+          </div>
+
+          <div class="plantacao-progresso-rotulo">
+            <span>Desenvolvimento da lavoura</span><span>65%</span>
+          </div>
+          <div class="barra-progresso"><span style="width: 65%;"></span></div>
+        </article>
+
+        <article class="plantacao-card feijao">
+          <div class="plantacao-topo">
+            <div>
+              <h3>Talhão Leste</h3>
+              <p class="plantacao-cultura">Feijão • 20 hectares</p>
+            </div>
+            <span class="plantacao-emoji">🫘</span>
+          </div>
+          <span class="badge badge-neutro">Preparo do solo</span>
+
+          <div class="plantacao-metricas">
+            <div class="metrica">
+              <span class="metrica-valor">28 sc/ha</span>
+              <span class="metrica-rotulo">Produtividade</span>
+            </div>
+            <div class="metrica">
+              <span class="metrica-valor">20 ha</span>
+              <span class="metrica-rotulo">Área</span>
+            </div>
+            <div class="metrica">
+              <span class="metrica-valor">40%</span>
+              <span class="metrica-rotulo">Preparado</span>
+            </div>
+          </div>
+
+          <div class="plantacao-progresso-rotulo">
+            <span>Desenvolvimento da lavoura</span><span>40%</span>
+          </div>
+          <div class="barra-progresso"><span style="width: 40%;"></span></div>
+        </article>
+      </section>
+
+      <!-- Histórico de atividades -->
+      <section class="painel">
+        <div class="painel-cabecalho">
+          <h2>Histórico de Atividades Rurais</h2>
+          <div class="painel-acoes">
+            <span class="legenda">Últimos registros da safra</span>
+            <input class="busca" type="search" data-busca placeholder="Buscar atividade...">
+          </div>
+        </div>
+
+        <div class="tabela-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Talhão</th>
+                <th>Atividade</th>
+                <th>Responsável</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>05/12/2026</td>
+                <td class="destaque">Talhão Norte</td>
+                <td><span class="badge badge-ok">Adubação</span></td>
+                <td>João Pereira</td>
+                <td>Aplicação de NPK 10-20-20</td>
+              </tr>
+              <tr>
+                <td>04/12/2026</td>
+                <td class="destaque">Talhão Sul</td>
+                <td><span class="badge badge-atencao">Pulverização</span></td>
+                <td>Maria Souza</td>
+                <td>Controle de lagarta-do-cartucho</td>
+              </tr>
+              <tr>
+                <td>02/12/2026</td>
+                <td class="destaque">Talhão Leste</td>
+                <td><span class="badge badge-neutro">Preparo do solo</span></td>
+                <td>Antônio Lima</td>
+                <td>Gradagem e correção com calcário</td>
+              </tr>
+              <tr>
+                <td>28/11/2026</td>
+                <td class="destaque">Talhão Norte</td>
+                <td><span class="badge badge-atencao">Pulverização</span></td>
+                <td>Carlos Mendes</td>
+                <td>Aplicação de fungicida preventivo</td>
+              </tr>
+              <tr>
+                <td>22/11/2026</td>
+                <td class="destaque">Talhão Sul</td>
+                <td><span class="badge badge-ok">Adubação</span></td>
+                <td>João Pereira</td>
+                <td>Adubação de cobertura com ureia</td>
+              </tr>
+              <tr>
+                <td>15/11/2026</td>
+                <td class="destaque">Talhão Leste</td>
+                <td><span class="badge badge-ok">Colheita</span></td>
+                <td>Maria Souza</td>
+                <td>Encerramento da safra anterior de feijão</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="rodape">
+        <span>© 2026 AgroCampo Produção Rural — Protótipo HTML5 + CSS3</span>
+        <span>JavaScript básico • Sistema de Gestão Agrícola</span>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

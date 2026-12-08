@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroCampo | Controle de Estoque Agrícola</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🌾</div>
+        <div>
+          <div class="brand-name">AgroCampo</div>
+          <div class="brand-sub">Produção Rural</div>
+        </div>
+      </div>
+
+      <div class="nav-label">Menu principal</div>
+      <nav class="nav">
+        <a href="index.html"><span class="icon">📊</span> Dashboard</a>
+        <a href="estoque.html" class="ativo"><span class="icon">📦</span> Estoque</a>
+        <a href="plantacoes.html"><span class="icon">🌱</span> Plantações</a>
+        <a href="financeiro.html"><span class="icon">💰</span> Financeiro</a>
+        <a href="maquinas.html"><span class="icon">🚜</span> Máquinas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        AgroCampo Produção Rural<br>
+        Safra 2025/2026
+      </div>
+    </aside>
+
+    <!-- ================= CONTEÚDO ================= -->
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h1>Controle de Estoque Agrícola</h1>
+          <p class="subtitulo">Cadastro e acompanhamento de insumos da fazenda</p>
+        </div>
+        <div class="data">📅 07 de dezembro de 2026</div>
+      </div>
+
+      <!-- Resumo rápido -->
+      <section class="cards-grid">
+        <article class="card card-kpi">
+          <span class="card-icone">📦</span>
+          <span class="card-rotulo">Insumos Cadastrados</span>
+          <div class="card-valor" id="total-insumos">7</div>
+          <p class="card-nota">Entre sementes, fertilizantes e defensivos</p>
+        </article>
+        <article class="card card-kpi alerta">
+          <span class="card-icone">⚠️</span>
+          <span class="card-rotulo">Abaixo do Mínimo</span>
+          <div class="card-valor" id="total-alertas">2 itens</div>
+          <p class="card-nota">Necessitam de reposição</p>
+        </article>
+        <article class="card card-kpi">
+          <span class="card-icone">🏷️</span>
+          <span class="card-rotulo">Fornecedores Ativos</span>
+          <div class="card-valor">4</div>
+          <p class="card-nota">Parceiros cadastrados</p>
+        </article>
+      </section>
+
+      <!-- Formulário de cadastro -->
+      <section class="painel">
+        <div class="painel-cabecalho">
+          <h2>Registrar Novo Insumo</h2>
+          <span class="legenda">Preencha os dados e clique em Registrar</span>
+        </div>
+
+        <form class="formulario" id="form-estoque" action="#" method="post">
+          <div class="campo">
+            <label for="insumo">Insumo</label>
+            <input type="text" id="insumo" name="insumo" placeholder="Ex.: Ureia" required>
+          </div>
+
+          <div class="campo">
+            <label for="categoria">Categoria</label>
+            <select id="categoria" name="categoria" required>
+              <option value="">Selecione...</option>
+              <option value="sementes">Sementes</option>
+              <option value="fertilizantes">Fertilizantes</option>
+              <option value="defensivos">Defensivos</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="quantidade">Quantidade</label>
+            <input type="number" id="quantidade" name="quantidade" min="1" placeholder="Ex.: 50" required>
+          </div>
+
+          <div class="campo">
+            <label for="unidade">Unidade</label>
+            <select id="unidade" name="unidade" required>
+              <option value="">Selecione...</option>
+              <option value="sacos">Sacos</option>
+              <option value="L">Litros (L)</option>
+              <option value="kg">Quilogramas (kg)</option>
+              <option value="t">Toneladas (t)</option>
+              <option value="un">Unidades</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="estoque_minimo">Estoque Mínimo</label>
+            <input type="number" id="estoque_minimo" name="estoque_minimo" min="0" placeholder="Ex.: 20" required>
+          </div>
+
+          <div class="campo">
+            <label for="fornecedor">Fornecedor</label>
+            <input type="text" id="fornecedor" name="fornecedor" placeholder="Ex.: AgroInsumos Ltda" required>
+          </div>
+
+          <div class="campo campo-acoes">
+            <button type="submit" class="btn">＋ Registrar</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Tabela de insumos -->
+      <section class="painel">
+        <div class="painel-cabecalho">
+          <h2>Insumos em Estoque</h2>
+          <div class="painel-acoes">
+            <span class="legenda">Atualizado em 07/12/2026</span>
+            <input class="busca" type="search" data-busca placeholder="Buscar insumo...">
+          </div>
+        </div>
+
+        <div class="tabela-wrap">
+          <table id="tabela-estoque">
+            <thead>
+              <tr>
+                <th>Insumo</th>
+                <th>Categoria</th>
+                <th class="numero">Qtd. Atual</th>
+                <th class="numero">Estoque Mínimo</th>
+                <th>Fornecedor</th>
+                <th>Situação</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="destaque">Ureia</td>
+                <td>Fertilizantes</td>
+                <td class="numero">8 sacos</td>
+                <td class="numero">20 sacos</td>
+                <td>AgroInsumos Ltda</td>
+                <td><span class="badge badge-alerta">Estoque baixo</span></td>
+              </tr>
+              <tr>
+                <td class="destaque">Semente de Soja BMX</td>
+                <td>Sementes</td>
+                <td class="numero">120 sacos</td>
+                <td class="numero">40 sacos</td>
+                <td>Sementes Cerrado</td>
+                <td><span class="badge badge-ok">Normal</span></td>
+              </tr>
+              <tr>
+                <td class="destaque">Glifosato 480</td>
+                <td>Defensivos</td>
+                <td class="numero">15 L</td>
+                <td class="numero">20 L</td>
+                <td>AgroDefesa</td>
+                <td><span class="badge badge-alerta">Estoque baixo</span></td>
+              </tr>
+              <tr>
+                <td class="destaque">Milho Híbrido DKB</td>
+                <td>Sementes</td>
+                <td class="numero">60 sacos</td>
+                <td class="numero">25 sacos</td>
+                <td>Sementes Cerrado</td>
+                <td><span class="badge badge-ok">Normal</span></td>
+              </tr>
+              <tr>
+                <td class="destaque">Fertilizante NPK 10-20-20</td>
+                <td>Fertilizantes</td>
+                <td class="numero">45 sacos</td>
+                <td class="numero">30 sacos</td>
+                <td>AgroInsumos Ltda</td>
+                <td><span class="badge badge-ok">Normal</span></td>
+              </tr>
+              <tr>
+                <td class="destaque">Inseticida Tiametoxam</td>
+                <td>Defensivos</td>
+                <td class="numero">18 L</td>
+                <td class="numero">10 L</td>
+                <td>AgroDefesa</td>
+                <td><span class="badge badge-ok">Normal</span></td>
+              </tr>
+              <tr>
+                <td class="destaque">Calcário Dolomítico</td>
+                <td>Fertilizantes</td>
+                <td class="numero">12 t</td>
+                <td class="numero">15 t</td>
+                <td>Mineradora Vale Verde</td>
+                <td><span class="badge badge-atencao">Atenção</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="rodape">
+        <span>© 2026 AgroCampo Produção Rural — Protótipo HTML5 + CSS3</span>
+        <span>JavaScript básico • Sistema de Gestão Agrícola</span>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

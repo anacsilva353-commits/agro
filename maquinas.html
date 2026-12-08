@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroCampo | Gestão de Máquinas e Manutenção</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">🌾</div>
+        <div>
+          <div class="brand-name">AgroCampo</div>
+          <div class="brand-sub">Produção Rural</div>
+        </div>
+      </div>
+
+      <div class="nav-label">Menu principal</div>
+      <nav class="nav">
+        <a href="index.html"><span class="icon">📊</span> Dashboard</a>
+        <a href="estoque.html"><span class="icon">📦</span> Estoque</a>
+        <a href="plantacoes.html"><span class="icon">🌱</span> Plantações</a>
+        <a href="financeiro.html"><span class="icon">💰</span> Financeiro</a>
+        <a href="maquinas.html" class="ativo"><span class="icon">🚜</span> Máquinas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        AgroCampo Produção Rural<br>
+        Safra 2025/2026
+      </div>
+    </aside>
+
+    <!-- ================= CONTEÚDO ================= -->
+    <main class="main">
+      <div class="topbar">
+        <div>
+          <h1>Máquinas e Manutenção</h1>
+          <p class="subtitulo">Frota agrícola, horas trabalhadas e manutenção preventiva</p>
+        </div>
+        <div class="data">📅 07 de dezembro de 2026</div>
+      </div>
+
+      <!-- Resumo da frota -->
+      <section class="cards-grid">
+        <article class="card card-kpi">
+          <span class="card-icone">🚜</span>
+          <span class="card-rotulo">Equipamentos</span>
+          <div class="card-valor">6</div>
+          <p class="card-nota">Tratores, colheitadeiras e pulverizadores</p>
+        </article>
+        <article class="card card-kpi">
+          <span class="card-icone">✅</span>
+          <span class="card-rotulo">Em Dia</span>
+          <div class="card-valor">4</div>
+          <p class="card-nota">Manutenções dentro do prazo</p>
+        </article>
+        <article class="card card-kpi alerta">
+          <span class="card-icone">🔧</span>
+          <span class="card-rotulo">Pendentes</span>
+          <div class="card-valor">2</div>
+          <p class="card-nota">Revisões a agendar</p>
+        </article>
+        <article class="card card-kpi">
+          <span class="card-icone">⏱️</span>
+          <span class="card-rotulo">Horas Trabalhadas</span>
+          <div class="card-valor">12.000 h</div>
+          <p class="card-nota">Somadas em toda a frota</p>
+        </article>
+      </section>
+
+      <!-- Tabela de equipamentos -->
+      <section class="painel">
+        <div class="painel-cabecalho">
+          <h2>Frota de Equipamentos</h2>
+          <div class="painel-acoes">
+            <span class="legenda">Horas trabalhadas e próximas revisões</span>
+            <input class="busca" type="search" data-busca placeholder="Buscar equipamento...">
+          </div>
+        </div>
+
+        <div class="tabela-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Equipamento</th>
+                <th>Tipo</th>
+                <th class="numero">Horas Trabalhadas</th>
+                <th class="numero">Próxima Revisão</th>
+                <th>Status</th>
+                <th>Responsável</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="destaque">Trator John Deere 6110J</td>
+                <td>Trator</td>
+                <td class="numero">1.980 h</td>
+                <td class="numero">2.000 h</td>
+                <td><span class="badge badge-alerta">Pendente</span></td>
+                <td>João Pereira</td>
+              </tr>
+              <tr>
+                <td class="destaque">Trator Massey Ferguson 4275</td>
+                <td>Trator</td>
+                <td class="numero">1.240 h</td>
+                <td class="numero">1.500 h</td>
+                <td><span class="badge badge-ok">Em dia</span></td>
+                <td>Carlos Mendes</td>
+              </tr>
+              <tr>
+                <td class="destaque">Colheitadeira Case IH Axial-Flow</td>
+                <td>Colheitadeira</td>
+                <td class="numero">3.410 h</td>
+                <td class="numero">3.500 h</td>
+                <td><span class="badge badge-ok">Em dia</span></td>
+                <td>Maria Souza</td>
+              </tr>
+              <tr>
+                <td class="destaque">Colheitadeira John Deere S780</td>
+                <td>Colheitadeira</td>
+                <td class="numero">2.870 h</td>
+                <td class="numero">2.800 h</td>
+                <td><span class="badge badge-alerta">Pendente</span></td>
+                <td>Antônio Lima</td>
+              </tr>
+              <tr>
+                <td class="destaque">Pulverizador Jacto Uniport 2500</td>
+                <td>Pulverizador</td>
+                <td class="numero">980 h</td>
+                <td class="numero">1.000 h</td>
+                <td><span class="badge badge-ok">Em dia</span></td>
+                <td>Carlos Mendes</td>
+              </tr>
+              <tr>
+                <td class="destaque">Pulverizador Stara Imperador</td>
+                <td>Pulverizador</td>
+                <td class="numero">1.520 h</td>
+                <td class="numero">1.600 h</td>
+                <td><span class="badge badge-ok">Em dia</span></td>
+                <td>João Pereira</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Formulário de manutenção -->
+      <section class="painel">
+        <div class="painel-cabecalho">
+          <h2>Registrar Nova Manutenção</h2>
+          <span class="legenda">Agende ou registre um serviço realizado</span>
+        </div>
+
+        <form class="formulario" id="form-manutencao" action="#" method="post">
+          <div class="campo">
+            <label for="equipamento">Equipamento</label>
+            <select id="equipamento" name="equipamento" required>
+              <option value="">Selecione...</option>
+              <option>Trator John Deere 6110J</option>
+              <option>Trator Massey Ferguson 4275</option>
+              <option>Colheitadeira Case IH Axial-Flow</option>
+              <option>Colheitadeira John Deere S780</option>
+              <option>Pulverizador Jacto Uniport 2500</option>
+              <option>Pulverizador Stara Imperador</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="tipo">Tipo de Manutenção</label>
+            <select id="tipo" name="tipo" required>
+              <option value="">Selecione...</option>
+              <option>Preventiva</option>
+              <option>Corretiva</option>
+              <option>Revisão periódica</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="data">Data</label>
+            <input type="date" id="data" name="data" required>
+          </div>
+
+          <div class="campo">
+            <label for="horas">Horas do Equipamento</label>
+            <input type="number" id="horas" name="horas" min="0" placeholder="Ex.: 1980" required>
+          </div>
+
+          <div class="campo">
+            <label for="responsavel">Responsável</label>
+            <input type="text" id="responsavel" name="responsavel" placeholder="Nome do técnico" required>
+          </div>
+
+          <div class="campo campo-acoes">
+            <button type="submit" class="btn">🔧 Registrar Manutenção</button>
+          </div>
+        </form>
+      </section>
+
+      <footer class="rodape">
+        <span>© 2026 AgroCampo Produção Rural — Protótipo HTML5 + CSS3</span>
+        <span>JavaScript básico • Sistema de Gestão Agrícola</span>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
